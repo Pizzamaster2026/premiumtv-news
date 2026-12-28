@@ -4,12 +4,5 @@
   "contact": {
     "whatsapp": "+4915213587388",
     "text": "Fragen zum Abo? Schreib mir auf WhatsApp."
-  },
-  "update": {
-    "versionCode": 40,
-    "versionName": "0.2.29",
-    "apkUrl": "https://github.com/Pizzamaster2026/premiumtv-news/releases/download/v0.2.29/PremiumTV_0.2.29.apk",
-    "notes": "",
-    "sha256": "5313ae1cd6b752b2e063c767a371dc6ab9846b8e143cd9051bbf8c776a3149e9"
   }
 }
